@@ -105,10 +105,9 @@ let notes = [
     })
     */
 
-    //Una vez subido el proyecto a GitHub lo conectamos
-    //a Render y añadimos estas líneas de código
+    //Añadimos estas líneas de código
     const PORT = process.env.PORT || 3001
-    app.listen(PORT, '0.0.0.0', () => {
+    app.listen(PORT, () => {
         console.log(`Server running on port ${PORT}`)
     })
 
